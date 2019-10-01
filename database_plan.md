@@ -1,0 +1,1 @@
+![](https://github.com/zoltanovics/Cinema/blob/master/adatbazis_terv.png)
